@@ -44,7 +44,9 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 <a name="Configuration"></a>
 # Configuration instructions
 
-This extension is not seen as a plugin, the Word files must be **copied manually to the Template folder** in order to be visible by the Report Generator GUI.     
+This extension is not seen as a plugin, the Word files must be **copied manually**     
+from the extension's templates folder: C:\ProgramData\CAST\CAST\Extensions\com.castsoftware.labs.templates.for.report.generator.1.0.0\templates    
+to the Report Generator Template folder, in order to be visible by the Report Generator GUI.         
 Usually this folder is set to C:\Users\<Windows user>\AppData\Local\CAST\ReportGenerator\1.7.0\Templates     
 
 <a name="expect"></a>
