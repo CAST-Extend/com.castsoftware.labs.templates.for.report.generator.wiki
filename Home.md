@@ -27,7 +27,7 @@ When you want to generate one of the standard reports, brought by Report Generat
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with all AIP versions from **8.2.0** and above.      
+This extension is compatible with all AIP versions **8.3.x**.      
 It is compatible with Report Generator 1.7.0        
 
 
@@ -36,9 +36,9 @@ It is compatible with Report Generator 1.7.0
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
 
-| CAST AIP release       | CSS 2.0 | CSS 3.0 | Oracle | Microsoft |
-| -----------------------|:-------:|:-------:|:------:|:---------:|
-| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)    | 
+| CAST AIP release       | CSS 2.0 | CSS 3.0 |
+| -----------------------|:-------:|:-------:|
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 
 
 
 <a name="Configuration"></a>
@@ -75,7 +75,7 @@ none
 
 ## Version 1.0.0 Release Notes
 * Initial release
-* Provides 5 templates, especially OWASP Top Ten Word report   
+* Provides 8 templates, especially OWASP Top Ten Word reports, in several flavors.
 
 
 
