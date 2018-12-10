@@ -11,7 +11,7 @@ The extension is published under GNU LGPL v3 open source license
 - [Configuration instructions](#Configuration)
 - [Operation instructions](#Operation)
 - [What results can you expect?](#expect)
-  - [List of quality rules](#rules)
+  - [List of Templates](#templates)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
 - [Release notes](#ReleaseNotes)
@@ -54,10 +54,19 @@ Usually this folder is set to C:\Users\<Windows user>\AppData\Local\CAST\ReportG
 
 Enhanced reports, with all Top Ten categories from A1 to A10, provided there are contributors.   
 
-<a name="rules"></a>
-## List of quality rules
+<a name="templates"></a>
+## List of templates
 
-none 
+| File name                            | Description |
+| -------------------------------------|-------------|
+| CISQ Security - Summary.docx         | Summary |
+| CISQ - Top 22 - Summary.docx         | Summary |
+| CWE - Top 25 - Summary.docx          | Summary |
+| OWASP-2013-Top10 - Detailed.docx     | 2013 |
+| OWASP-2013-Top10 - Summary.docx      | 2013 |
+| **OWASP-2017-Top10 - Detailed.docx** | summary + detailed violations with bookmarks, limited to 5 violations per QR |
+| **OWASP-2017-Top10 - Detailed (COUNT=-1).docx**  | same as above, but no limit in number of violations per QR |
+| OWASP-2017-Top10 - Summary.docx       | Summary of OWASP 2017 top 10 violations  |
 
 <a name="KnownIssues"></a>
 # Known issues
@@ -77,5 +86,6 @@ none
 * Initial release
 * Provides 8 templates, especially OWASP Top Ten Word reports, in several flavors.
 
-
+## Version 1.1.0 Release Notes
+* Next release
 
