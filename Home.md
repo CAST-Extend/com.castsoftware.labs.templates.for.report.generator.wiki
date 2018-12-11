@@ -18,7 +18,8 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This extension provides updated Word templates for Report Generator 1.7.0      
+This extension provides updated Word templates for Report Generator 1.7.0, for OWASP Top Ten reports.     
+This extension updates 7 of the templates listed at [Officially supported templates](https://doc.castsoftware.com/display/DOCCOM/CAST+Report+Generator+-+Templates+and+output+options#CASTReportGenerator-Templatesandoutputoptions-Officiallysupportedtemplates). 
 
 <a name="situation"></a>
 # In what situation should you install this extension?
